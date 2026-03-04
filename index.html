@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Backend Academy - Apprenez le Développement Serveur</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Backend<span>Academy</span></a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero">Accueil</a></li>
+                <li><a href="#about">C'est quoi le Backend ?</a></li>
+                <li><a href="#php">PHP</a></li>
+                <li><a href="#python">Python</a></li>
+                <li><a href="#nodejs">Node.js</a></li>
+                <li><a href="#comparison">Comparatif</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="container hero-content">
+            <h1>Maîtrisez le Cœur du Web</h1>
+            <p>Découvrez les technologies qui propulsent les sites les plus populaires au monde. Apprenez, comparez et choisissez votre voie.</p>
+            <a href="#about" class="btn">Commencer l'Aventure</a>
+        </div>
+    </header>
+
+    <!-- About Backend -->
+    <section class="section about" id="about">
+        <div class="container">
+            <h2 class="section-title">Qu'est-ce que le Développement Backend ?</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Le backend est la partie "invisible" d'un site web. C'est le moteur qui gère les données, les utilisateurs, et la logique métier. Sans lui, un site ne serait qu'une page statique sans interaction réelle.</p>
+                    <p>Il communique avec la base de données, traite les formulaires, gère l'authentification et envoie les informations nécessaires au frontend (la partie visible).</p>
+                </div>
+                <div class="about-features">
+                    <div class="feature-card">
+                        <h3>Base de Données</h3>
+                        <p>Stockage et récupération des informations.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Sécurité</h3>
+                        <p>Protection des données sensibles.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>APIs</h3>
+                        <p>Communication entre différents services.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PHP Section -->
+    <section class="section tech php" id="php">
+        <div class="container">
+            <div class="tech-header">
+                <div class="tech-icon php-icon">PHP</div>
+                <h2>PHP : Le Vétéran du Web</h2>
+            </div>
+            <div class="tech-content">
+                <div class="tech-info">
+                    <p>PHP est un langage de script côté serveur conçu spécifiquement pour le développement web. Il est simple à apprendre et extrêmement populaire.</p>
+                    <div class="pros-cons">
+                        <div class="pros">
+                            <h4>Forces</h4>
+                            <ul>
+                                <li>Déploiement ultra-simple</li>
+                                <li>Énorme communauté</li>
+                                <li>Idéal pour les CMS (WordPress)</li>
+                            </ul>
+                        </div>
+                        <div class="cons">
+                            <h4>Faiblesses</h4>
+                            <ul>
+                                <li>Syntaxe parfois incohérente</li>
+                                <li>Moins performant pour le temps réel</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="code-block">
+                    <div class="code-header">index.php</div>
+                    <pre><code>&lt;?php
+  echo "Hello, World!";
+?&gt;</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Python Section -->
+    <section class="section tech python" id="python">
+        <div class="container">
+            <div class="tech-header">
+                <div class="tech-icon python-icon">PY</div>
+                <h2>Python : La Puissance de la Lisibilité</h2>
+            </div>
+            <div class="tech-content">
+                <div class="tech-info">
+                    <p>Python est célèbre pour sa syntaxe claire et concise. Dans le web, il brille grâce à des frameworks robustes comme Django et Flask.</p>
+                    <div class="pros-cons">
+                        <div class="pros">
+                            <h4>Forces</h4>
+                            <ul>
+                                <li>Syntaxe très lisible</li>
+                                <li>Excellent pour l'IA et la Data</li>
+                                <li>Frameworks "piles incluses" (Django)</li>
+                            </ul>
+                        </div>
+                        <div class="cons">
+                            <h4>Faiblesses</h4>
+                            <ul>
+                                <li>Vitesse d'exécution plus lente</li>
+                                <li>Consommation mémoire élevée</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="code-block">
+                    <div class="code-header">app.py</div>
+                    <pre><code>def greet():
+    print("Hello, World!")
+
+greet()</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Node.js Section -->
+    <section class="section tech nodejs" id="nodejs">
+        <div class="container">
+            <div class="tech-header">
+                <div class="tech-icon node-icon">JS</div>
+                <h2>Node.js : Le Temps Réel à l'Honneur</h2>
+            </div>
+            <div class="tech-content">
+                <div class="tech-info">
+                    <p>Node.js permet d'utiliser JavaScript côté serveur. Il est basé sur le moteur V8 de Google et utilise un modèle non-bloquant très performant.</p>
+                    <div class="pros-cons">
+                        <div class="pros">
+                            <h4>Forces</h4>
+                            <ul>
+                                <li>Performance exceptionnelle</li>
+                                <li>Même langage partout (JS)</li>
+                                <li>Écosystème NPM gigantesque</li>
+                            </ul>
+                        </div>
+                        <div class="cons">
+                            <h4>Faiblesses</h4>
+                            <ul>
+                                <li>Difficile pour les calculs lourds</li>
+                                <li>Évolue très rapidement</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="code-block">
+                    <div class="code-header">server.js</div>
+                    <pre><code>const http = require('http');
+
+http.createServer((req, res) => {
+  res.end('Hello World');
+}).listen(3000);</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="section comparison" id="comparison">
+        <div class="container">
+            <h2 class="section-title">Tableau Comparatif</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Critère</th>
+                            <th>PHP</th>
+                            <th>Python</th>
+                            <th>Node.js</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Difficulté</td>
+                            <td>Facile</td>
+                            <td>Très Facile</td>
+                            <td>Moyenne</td>
+                        </tr>
+                        <tr>
+                            <td>Vitesse</td>
+                            <td>Moyenne</td>
+                            <td>Lente</td>
+                            <td>Rapide</td>
+                        </tr>
+                        <tr>
+                            <td>Temps Réel</td>
+                            <td>Limité</td>
+                            <td>Correct</td>
+                            <td>Excellent</td>
+                        </tr>
+                        <tr>
+                            <td>Hébergement</td>
+                            <td>Partout</td>
+                            <td>Cloud / VPS</td>
+                            <td>Cloud / VPS</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Backend Academy. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" title="Retour en haut">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
